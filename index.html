@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trie + Heap Autocomplete</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">DATA STRUCTURES PROJECT</p>
+      <h1>Autocomplete Engine</h1>
+      <p class="subtitle">Trie prefix search · Max-heap ranking · Personalized history</p>
+    </header>
+
+    <section class="panel">
+      <label for="userId">Demo user ID</label>
+      <input id="userId" type="text" value="user101" maxlength="30">
+      <label for="searchBox">Start typing a word</label>
+      <div class="search-wrap">
+        <input id="searchBox" type="search" placeholder="Try: app, data, pro..." autocomplete="off">
+        <span class="search-icon">⌕</span>
+      </div>
+      <p class="hint">Suggestions update automatically as you type. Choose one to record it in your recent history.</p>
+      <div id="suggestions" class="suggestions" aria-live="polite">
+        <p class="empty">Type at least one character to see suggestions.</p>
+      </div>
+    </section>
+
+    <section class="details-grid">
+      <article class="panel">
+        <h2>Recent searches</h2>
+        <div id="history" class="chips"><span class="muted">No searches yet.</span></div>
+      </article>
+      <article class="panel">
+        <h2>Engine statistics</h2>
+        <div id="stats" class="stats">Loading…</div>
+      </article>
+    </section>
+
+    <section class="panel explanation">
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Trie:</strong> characters form a tree, so the engine follows the prefix path instead of checking every word.</li>
+        <li><strong>Prefix traversal:</strong> collect complete words below the matched prefix node.</li>
+        <li><strong>Max-heap:</strong> rank matches by frequency and pop the highest-scoring five.</li>
+        <li><strong>Hash map:</strong> store each user's recent searches under their user ID; recent words receive a small ranking bonus.</li>
+      </ol>
+      <p class="note">This is a local educational demo. User history is kept in memory and resets when the server restarts.</p>
+    </section>
+    <footer>Built with Python, Flask, JavaScript, Trie and Heap</footer>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

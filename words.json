@@ -1,0 +1,338 @@
+[
+  {
+    "word": "apple",
+    "frequency": 95
+  },
+  {
+    "word": "application",
+    "frequency": 88
+  },
+  {
+    "word": "apply",
+    "frequency": 73
+  },
+  {
+    "word": "appointment",
+    "frequency": 45
+  },
+  {
+    "word": "appreciate",
+    "frequency": 38
+  },
+  {
+    "word": "appetite",
+    "frequency": 31
+  },
+  {
+    "word": "banana",
+    "frequency": 82
+  },
+  {
+    "word": "bandwidth",
+    "frequency": 29
+  },
+  {
+    "word": "bank",
+    "frequency": 67
+  },
+  {
+    "word": "basketball",
+    "frequency": 52
+  },
+  {
+    "word": "beautiful",
+    "frequency": 91
+  },
+  {
+    "word": "because",
+    "frequency": 84
+  },
+  {
+    "word": "begin",
+    "frequency": 62
+  },
+  {
+    "word": "biology",
+    "frequency": 34
+  },
+  {
+    "word": "browser",
+    "frequency": 77
+  },
+  {
+    "word": "build",
+    "frequency": 69
+  },
+  {
+    "word": "business",
+    "frequency": 90
+  },
+  {
+    "word": "calculate",
+    "frequency": 43
+  },
+  {
+    "word": "camera",
+    "frequency": 58
+  },
+  {
+    "word": "campus",
+    "frequency": 26
+  },
+  {
+    "word": "career",
+    "frequency": 49
+  },
+  {
+    "word": "class",
+    "frequency": 76
+  },
+  {
+    "word": "cloud",
+    "frequency": 81
+  },
+  {
+    "word": "code",
+    "frequency": 99
+  },
+  {
+    "word": "coding",
+    "frequency": 87
+  },
+  {
+    "word": "computer",
+    "frequency": 93
+  },
+  {
+    "word": "create",
+    "frequency": 71
+  },
+  {
+    "word": "creative",
+    "frequency": 39
+  },
+  {
+    "word": "customer",
+    "frequency": 64
+  },
+  {
+    "word": "data",
+    "frequency": 100
+  },
+  {
+    "word": "database",
+    "frequency": 89
+  },
+  {
+    "word": "dataset",
+    "frequency": 57
+  },
+  {
+    "word": "debug",
+    "frequency": 46
+  },
+  {
+    "word": "design",
+    "frequency": 86
+  },
+  {
+    "word": "development",
+    "frequency": 92
+  },
+  {
+    "word": "dictionary",
+    "frequency": 24
+  },
+  {
+    "word": "digital",
+    "frequency": 78
+  },
+  {
+    "word": "document",
+    "frequency": 51
+  },
+  {
+    "word": "education",
+    "frequency": 74
+  },
+  {
+    "word": "engine",
+    "frequency": 61
+  },
+  {
+    "word": "example",
+    "frequency": 97
+  },
+  {
+    "word": "experience",
+    "frequency": 83
+  },
+  {
+    "word": "frequency",
+    "frequency": 42
+  },
+  {
+    "word": "function",
+    "frequency": 79
+  },
+  {
+    "word": "generate",
+    "frequency": 56
+  },
+  {
+    "word": "google",
+    "frequency": 96
+  },
+  {
+    "word": "graph",
+    "frequency": 47
+  },
+  {
+    "word": "heap",
+    "frequency": 40
+  },
+  {
+    "word": "history",
+    "frequency": 72
+  },
+  {
+    "word": "information",
+    "frequency": 94
+  },
+  {
+    "word": "internet",
+    "frequency": 98
+  },
+  {
+    "word": "keyboard",
+    "frequency": 33
+  },
+  {
+    "word": "learning",
+    "frequency": 85
+  },
+  {
+    "word": "machine",
+    "frequency": 80
+  },
+  {
+    "word": "management",
+    "frequency": 66
+  },
+  {
+    "word": "market",
+    "frequency": 59
+  },
+  {
+    "word": "mobile",
+    "frequency": 75
+  },
+  {
+    "word": "network",
+    "frequency": 90
+  },
+  {
+    "word": "notebook",
+    "frequency": 36
+  },
+  {
+    "word": "online",
+    "frequency": 88
+  },
+  {
+    "word": "optimization",
+    "frequency": 32
+  },
+  {
+    "word": "performance",
+    "frequency": 68
+  },
+  {
+    "word": "personalized",
+    "frequency": 23
+  },
+  {
+    "word": "prefix",
+    "frequency": 54
+  },
+  {
+    "word": "program",
+    "frequency": 82
+  },
+  {
+    "word": "programming",
+    "frequency": 95
+  },
+  {
+    "word": "project",
+    "frequency": 92
+  },
+  {
+    "word": "python",
+    "frequency": 99
+  },
+  {
+    "word": "ranking",
+    "frequency": 48
+  },
+  {
+    "word": "recent",
+    "frequency": 37
+  },
+  {
+    "word": "recommendation",
+    "frequency": 63
+  },
+  {
+    "word": "search",
+    "frequency": 100
+  },
+  {
+    "word": "searching",
+    "frequency": 70
+  },
+  {
+    "word": "software",
+    "frequency": 89
+  },
+  {
+    "word": "student",
+    "frequency": 77
+  },
+  {
+    "word": "suggestion",
+    "frequency": 60
+  },
+  {
+    "word": "system",
+    "frequency": 96
+  },
+  {
+    "word": "technology",
+    "frequency": 91
+  },
+  {
+    "word": "tree",
+    "frequency": 55
+  },
+  {
+    "word": "trie",
+    "frequency": 44
+  },
+  {
+    "word": "tutorial",
+    "frequency": 50
+  },
+  {
+    "word": "user",
+    "frequency": 87
+  },
+  {
+    "word": "website",
+    "frequency": 93
+  },
+  {
+    "word": "word",
+    "frequency": 98
+  }
+]
